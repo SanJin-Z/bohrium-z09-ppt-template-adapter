@@ -1,0 +1,20 @@
+{
+  "case_id": "synthetic-z09-example-001",
+  "title": "Synthetic Academic Template Adaptation Example (Not Official Case)",
+  "audience": "Department seminar audience (10 min)",
+  "duration_minutes": 10,
+  "slide_count": 3,
+  "output_contract": {
+    "type": "object",
+    "required": ["case_id", "status", "editable_deck", "evidence_map", "change_log", "slides", "uncertainties"],
+    "properties": {
+      "case_id": {"type": "string"},
+      "status": {"type": "string", "enum": ["completed", "completed_with_warnings", "partial", "failed"]},
+      "editable_deck": {"type": "file"},
+      "evidence_map": {"type": "file"},
+      "change_log": {"type": "file"},
+      "slides": {"type": "array"},
+      "uncertainties": {"type": "array"}
+    }
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "case_id": "synthetic-z09-example-001",
+  "mode": "create",
+  "goal": "Demonstrate multi-master template adaptation with bilingual CJK+Latin support and evidence mapping",
+  "audience": "Department seminar audience",
+  "duration_minutes": 10,
+  "slide_count": 3,
+  "batch_rules": {
+    "unify_footer": "Synthetic Seminar | Template Adaptation Demo",
+    "unify_slide_numbers": true
+  },
+  "slides": [
+    {
+      "role": "cover",
+      "layout": {"master": 0, "layout": 0},
+      "title": "Synthetic Template Adaptation Demo (模板适配示例)",
+      "subtitle": "Author Name | Synthetic Department Seminar",
+      "time_seconds": 30,
+      "notes": {"delivery": "Introduce the adaptation pipeline and template constraints."}
+    },
+    {
+      "role": "table",
+      "layout": {"master": 0, "layout": 1},
+      "title": "Native Theme-Styled Table Replaces Static Screenshots",
+      "claim": "Theme colors and readable typography hold across rows without rasterizing text.",
+      "bullets": [
+        "**Editable table**: Cells inherit theme accent1 header and contrast-checked ink.",
+        "**Traceable**: Every row cites synthetic source table coordinates."
+      ],
+      "table": {
+        "headers": ["Method", "F1 Score", "Params (M)"],
+        "rows": [
+          ["Baseline", "0.78", "110"],
+          ["Adapted Model", "0.86", "112"]
+        ],
+        "highlight_rows": [1],
+        "caption": "Synthetic Table 1: Model comparison."
+      },
+      "evidence": [
+        {"file": "sample_case.json", "locator": "Synthetic example table"}
+      ],
+      "time_seconds": 120,
+      "notes": {
+        "emphasis": "Highlight row 2 (+0.08 F1) while keeping parameter count nearly constant.",
+        "transition": "Move to closing takeaways."
+      }
+    },
+    {
+      "role": "conclusion",
+      "layout": {"master": 1, "layout": 0},
+      "title": "Summary & Limitations",
+      "claim": "Multi-master inheritance, typography floors, and 6-gate audit preserve quality.",
+      "bullets": [
+        "Master themes, fonts, and logos remain intact across all slides.",
+        "PDF/PNG parity check flags missing renderers or font substitutions honestly."
+      ],
+      "evidence": [
+        {"file": "sample_case.json", "locator": "Synthetic closing summary"}
+      ],
+      "time_seconds": 60,
+      "notes": {"delivery": "Invite questions and note synthetic demo status."}
+    }
+  ],
+  "uncertainties": ["Synthetic demonstration example; not an official benchmark test case."],
+  "change_log": [{"version": "1.0", "change": "Synthetic minimal example plan"}]
+}
